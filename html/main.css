@@ -1,0 +1,526 @@
+/* 폰트들 */
+@font-face {
+  font-family: "Aggravo";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2108@1.1/SBAggroB.woff")
+    format("woff");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aggravo";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2108@1.1/SBAggroM.woff")
+    format("woff");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Aggravo";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2108@1.1/SBAggroL.woff")
+    format("woff");
+  font-weight: 300;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pretendard";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Bold.woff2")
+    format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pretendard";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-ExtraLight.woff2")
+    format("woff2");
+  font-weight: 200;
+  font-display: swap;
+}
+
+/*-----------------------------------------------------------------*/
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #fcfcfc;
+}
+/* 상단페이지 */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 70px;
+  background-color: #ffffff;
+  display: flex;
+  z-index: 1000;
+
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.toplogo {
+  position: absolute;
+  top: 7px;
+  left: 150px;
+}
+.navigation {
+  margin: 0 auto;
+  display: flex;
+  margin-top: 20px;
+  gap: 100px;
+  font-size: 16px;
+}
+.navigation a {
+  text-decoration: none;
+  color: #626262;
+}
+.signInUp {
+  position: absolute;
+  top: 20px;
+  right: 150px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 14px;
+}
+.signInUp a {
+  text-decoration: none;
+  color: #626262;
+}
+
+/* 메인페이지 */
+.main {
+  position: relative;
+  height: 350px;
+  background-color: #fef2d9;
+  text-align: center;
+  padding: 100px;
+  margin-top: 100px;
+}
+.main h1 {
+  color: #ff9d00;
+  font-size: 200px;
+}
+.onTheStreet {
+  position: absolute;
+  top: 350px;
+  left: 550px;
+  z-index: 4;
+}
+.footprint {
+  position: absolute;
+  top: 80px;
+  left: 490px;
+  z-index: 1;
+}
+.searchCat {
+  position: absolute;
+  right: 455px;
+  top: 90px;
+  z-index: 2;
+}
+.logo {
+  position: absolute;
+  top: 210px;
+  left: 450px;
+  z-index: 3;
+}
+.main p {
+  font-size: 30px;
+}
+.subtitle {
+  position: absolute;
+  top: 320px;
+  left: 580px;
+  z-index: 4;
+}
+.triangle {
+  position: absolute;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 40px 35px 0px 35px;
+  border-color: #fef2d9 transparent transparent transparent;
+  top: 628px;
+  left: 720px;
+}
+/* 설명 */
+.information {
+  margin: 140px 0px 100px 0px;
+  height: 640px;
+  display: flex;
+  position: relative;
+  transform: scale(0.8);
+  transform-origin: top center;
+
+  /* background-color: #727272;*/
+  /*8888888888888888888888888888888888888888888888888888888888888*/
+}
+.searchCenter {
+  position: absolute;
+  top: 150px;
+  left: 500px;
+}
+.information h3 {
+  position: absolute;
+  font-family: "Aggravo", sans-serif;
+  font-weight: 700;
+  font-size: 100px;
+  color: #fcfcfc;
+  -webkit-text-stroke: 2px #ff9d00;
+}
+.ifULikeCat {
+  position: absolute;
+  font-family: "Aggravo", sans-serif;
+  font-weight: 700;
+  font-size: 35px;
+  top: -35px;
+  left: 130px;
+  color: #ff9d00;
+}
+.mapSee {
+  left: 120px;
+  top: 20px;
+}
+.cuteCat {
+  left: 950px;
+  top: 325px;
+}
+.round1 {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  left: 950px;
+  background-color: #ffcf712b;
+  border: 3px solid #ffc362;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.text {
+  text-align: center;
+  color: #f09400;
+}
+.round1 h6 {
+  font-family: "Aggravo", sans-serif;
+  font-weight: 500;
+  font-size: 22px;
+  margin: 0px 0px 10px 0px;
+}
+.round1 p {
+  font-family: "Aggravo", sans-serif;
+  font-weight: 300;
+  font-size: 15px;
+  margin: 0;
+}
+.round2 {
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  left: 280px;
+  bottom: -20px;
+  background-color: #ffcf712b;
+  border: 3px solid #ffc362;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.round2 h6 {
+  font-family: "Aggravo", sans-serif;
+  font-weight: 5 00;
+  font-size: 20px;
+  margin: 0px 0px 10px 0px;
+}
+.round2 p {
+  font-family: "Aggravo", sans-serif;
+  font-weight: 300;
+  font-size: 12px;
+  margin: 0;
+}
+
+/* 지도 부분 */
+#suroundedCat {
+  scroll-margin-top: 120px;
+}
+.suroundedCat {
+  position: relative;
+  height: 675px;
+  margin: 60px 0px 60px 0px;
+}
+.suroundMe {
+  position: absolute;
+  font-family: "Pretendard", sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  top: -28px;
+  left: 135px;
+  color: #ff9d00;
+}
+.navLiveWith {
+  position: absolute;
+  font-family: "Pretendard", sans-serif;
+  font-weight: 200;
+  font-size: 18px;
+  top: 15px;
+  left: 135px;
+  color: #767676;
+}
+.suroundedCat button {
+  position: absolute;
+  border-radius: 100px;
+  background-color: #fcfcfc;
+  border: 1px solid #ff9d00;
+  color: #ff9d00;
+  left: 445px;
+  top: 5px;
+  font-weight: 900px;
+  width: 160px;
+  height: 40px;
+}
+.map {
+  position: absolute;
+  top: 95px;
+  left: 135px;
+}
+input.img-button {
+  background: url("https://i.ibb.co/3493r17/cat.jpg") no-repeat;
+  width: 180px;
+  height: 180px;
+}
+.pins input.p1 {
+  position: relative;
+  background: url("/img/locationPointer.png") no-repeat;
+  width: 50px;
+  height: 50px;
+  border: none;
+  top: 160px;
+  left: 540px;
+  cursor: pointer;
+}
+.pins input.p2 {
+  position: relative;
+  background: url("/img/locationPointer.png") no-repeat;
+  width: 50px;
+  height: 50px;
+  border: none;
+  top: 270px;
+  left: 1030px;
+  cursor: pointer;
+}
+.pins input.p3 {
+  position: relative;
+  background: url("/img/locationPointer.png") no-repeat;
+  width: 50px;
+  height: 50px;
+  border: none;
+  top: 345px;
+  left: 280px;
+  cursor: pointer;
+}
+.pins input.p4 {
+  position: relative;
+  background: url("/img/locationPointer.png") no-repeat;
+  width: 50px;
+  height: 50px;
+  border: none;
+  top: 515px;
+  left: 420px;
+  cursor: pointer;
+}
+.pins input.p5 {
+  position: relative;
+  background: url("/img/locationPointer.png") no-repeat;
+  width: 50px;
+  height: 50px;
+  border: none;
+  top: 465px;
+  left: 580px;
+  cursor: pointer;
+}
+/* 현재 인기 고양이 */
+#nowFamousCat {
+  scroll-margin-top: 120px;
+}
+.nowFamousCat {
+  margin-bottom: 200px;
+}
+.mid {
+  padding: 0px 12px 0px 12px;
+}
+.last {
+  text-align: center;
+}
+h2,
+p {
+  margin: 0px;
+}
+.one {
+  padding-left: 148px;
+  margin-top: 100px;
+  margin-bottom: 50px;
+}
+
+/* 메인화면 커뮤니티 */
+#mainCommunity {
+  scroll-margin-top: 120px;
+}
+.mainCommunity {
+  position: relative;
+}
+.loveCat {
+  position: relative;
+  height: 145px;
+  text-align: center;
+  color: #ffa81d;
+  margin-bottom: 50px;
+}
+.loveCat h6 {
+  position: absolute;
+  font-family: "Pretendard", sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  top: -60px;
+  left: 560px;
+  color: #ff9d00;
+}
+.loveCat p {
+  position: absolute;
+  font-family: "Pretendard", sans-serif;
+  font-weight: 300;
+  font-size: 15px;
+  top: 15px;
+  left: 610px;
+  color: #767676;
+  margin-top: 15px;
+}
+.search {
+  position: absolute;
+  top: 100px;
+  left: 420px;
+}
+.writeBtn {
+  position: absolute;
+  top: 100px;
+  right: 360px;
+  border-radius: 100px;
+  background-color: #fcfcfc;
+  border: 1px solid #ff9d00;
+  color: #ff9d00;
+  width: 180px;
+  height: 40px;
+}
+.littleComunity {
+  position: relative;
+  margin: 0px 230px 0px 230px;
+  height: 1000px;
+}
+.filterBtn {
+  display: flex;
+  gap: 20px;
+}
+.allBtn {
+  padding: 8px 4px;
+  color: #747474;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+  background-color: #fcfcfc;
+}
+.allBtn:hover {
+  color: #d98500;
+}
+.keywordBtn {
+  padding: 8px 4px;
+  color: #747474;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+  background-color: #fcfcfc;
+}
+.keywordBtn:hover {
+  color: #d98500;
+}
+.catBtn {
+  padding: 8px 4px;
+  color: #747474;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+  background-color: #fcfcfc;
+}
+.catBtn:hover {
+  color: #d98500;
+}
+
+/* 게시물 리스트 */
+.postList {
+  margin-top: 30px;
+  padding: 0px 30px 0px 30px;
+}
+/* 게시물1 */
+.post1 {
+  display: flex;
+  padding: 25px 0px 25px 0px;
+}
+.profile1 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.name1 {
+  font-weight: 700;
+  color: #000000;
+}
+.date1 {
+  font-weight: 300;
+  font-size: 12px;
+  color: #a1a1a1;
+}
+.tags1 {
+  margin: 8px 0px 8px 0px;
+}
+.tags1 span {
+  padding: 4px 8px 4px 8px;
+  font-size: 11px;
+  background-color: #f2f2f2;
+  border-radius: 20px;
+  margin-right: 6px;
+  color: #666;
+}
+.title1 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #ff9d00;
+  margin: 10px 0px 6px 0px;
+}
+.desc1 {
+  font-size: 13px;
+  color: #656565;
+}
+.location1 {
+  font-size: 11px;
+  color: #979797;
+}
+.right1 {
+  margin-left: auto;
+}
+.right1 img {
+  width: 200px;
+}
+.gotoCommunity {
+  text-align: center;
+  margin-top: 30px; /* 위쪽 여백 */
+}
+
+.gotoCommunity a {
+  padding: 10px 30px;
+  border-radius: 50px;
+  background-color: #ff9d00;
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+}
